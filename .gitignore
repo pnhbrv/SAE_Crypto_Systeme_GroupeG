@@ -1,0 +1,36 @@
+# Fichiers compilés Java
+*.class
+*.jar
+*.war
+*.ear
+out/
+bin/
+build/
+target/
+
+# Fichiers IDE
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+
+# Système (macOS / Windows / Linux)
+.DS_Store
+Thumbs.db
+*~
+*.swp
+
+# Logs et données d'exécution locales
+*.log
+logs/
+data/
+*.key
+*.pem
+*.p12
+hs_err_pid*
+
+# Archives générées
+*.zip
+!tactic.zip
